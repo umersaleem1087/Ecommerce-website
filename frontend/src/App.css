@@ -1,0 +1,128 @@
+/* Custom E-commerce Styles */
+
+/* Product Card Hover Effects */
+.product-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.product-card .card-img-top {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/* Link hover effect */
+a.hover-primary:hover {
+  color: #0d6efd !important;
+}
+
+/* Smooth transitions */
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+/* Hover shadow for cards */
+.hover-shadow-lg:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Toast notifications z-index */
+.Toastify__toast-container {
+  z-index: 9999 !important;
+}
+
+/* Modal backdrop fix */
+.modal.show {
+  padding-right: 0 !important;
+}
+
+/* Admin sidebar styling */
+.admin-sidebar {
+  min-height: calc(100vh - 60px);
+  background: #fff;
+  border-right: 1px solid #dee2e6;
+}
+
+/* Timeline styling for order tracking */
+.timeline {
+  position: relative;
+}
+
+/* Form focus states */
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Button loading state */
+.btn .spinner-border {
+  width: 1rem;
+  height: 1rem;
+  border-width: 0.15em;
+}
+
+/* Responsive fixes */
+@media (max-width: 768px) {
+  .product-card:hover {
+    transform: translateY(-3px);
+  }
+}
+
+/* Image object fit */
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Navbar active state */
+.navbar-nav .nav-link.active {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+/* Tracking number styling */
+.tracking-number {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-gradient-dark {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+/* Cursor pointer */
+.cursor-pointer {
+  cursor: pointer;
+}
